@@ -1,6 +1,7 @@
 # todolist
 
 A new Flutter project.
+Akibat tidak sengaja menghapus repo sebelumnya di github dekstop
 
 ## Getting Started
 
